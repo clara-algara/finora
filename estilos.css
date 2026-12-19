@@ -1,0 +1,27 @@
+/* Tema Finora, los mismos colores que la app. */
+:root {
+  --fondo: #0B1116; --panel: #111A22; --tarjeta: #1E293B; --borde: #334155;
+  --acento: #22C55E; --acento-hover: #0E9F6E;
+  --texto: #F9FAFB; --texto-sec: #94A3B8; --texto-min: #94A3B8;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--fondo); color: var(--texto);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.6;
+}
+main { max-width: 720px; margin: 0 auto; padding: 48px 20px 64px; }
+header { display: flex; align-items: center; gap: 12px; margin-bottom: 32px; }
+header img { width: 40px; height: 40px; }
+h1 { font-size: 1.8rem; margin: 0; }
+h2 { font-size: 1.15rem; margin: 32px 0 8px; color: var(--texto); }
+p, li { color: var(--texto-sec); }
+.tarjeta { background: var(--tarjeta); border: 1px solid var(--borde); border-radius: 12px; padding: 20px 24px; }
+a { color: var(--texto); text-decoration-color: var(--acento); text-underline-offset: 3px; }
+a:hover { color: var(--acento); }
+.boton {
+  display: inline-block; margin-top: 8px; padding: 10px 18px; border-radius: 10px;
+  background: var(--acento); color: var(--fondo); text-decoration: none; font-weight: 600;
+}
+.boton:hover { background: var(--acento-hover); color: var(--fondo); }
+footer { margin-top: 48px; font-size: 0.85rem; color: var(--texto-min); }
+footer p { color: var(--texto-min); }
